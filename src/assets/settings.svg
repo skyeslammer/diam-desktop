@@ -1,0 +1,11 @@
+<svg width="131" height="131" viewBox="0 0 131 131" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect y="53" width="25" height="25" rx="4" fill="white"/>
+<rect x="10.3457" y="102.977" width="25" height="25" rx="4" transform="rotate(-45 10.3457 102.977)" fill="white"/>
+<rect x="53" y="106" width="25" height="25" rx="4" fill="white"/>
+<rect x="85.299" y="102.977" width="25" height="25" rx="4" transform="rotate(-45 85.299 102.977)" fill="white"/>
+<rect x="53" width="25" height="25" rx="4" fill="white"/>
+<rect x="10.3457" y="28.0233" width="25" height="25" rx="4" transform="rotate(-45 10.3457 28.0233)" fill="white"/>
+<rect x="106" y="53" width="25" height="25" rx="4" fill="white"/>
+<rect x="85.299" y="28.0233" width="25" height="25" rx="4" transform="rotate(-45 85.299 28.0233)" fill="white"/>
+<path d="M66 19C91.4051 19 112 39.5949 112 65C112 90.4051 91.4051 111 66 111C40.5949 111 20 90.4051 20 65C20 39.5949 40.5949 19 66 19ZM66 45.9053C55.4545 45.9053 46.9053 54.4545 46.9053 65C46.9053 75.5455 55.4545 84.0947 66 84.0947C76.5455 84.0947 85.0947 75.5455 85.0947 65C85.0947 54.4545 76.5455 45.9053 66 45.9053Z" fill="white"/>
+</svg>
