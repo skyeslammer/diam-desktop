@@ -21,7 +21,7 @@ enum RegisterMethod {
 function SetupWindow({ title, subtitle, children }: SetupWindowProps) {
   return (
     <div className="flex flex-col gap-6 items-center justify-center bg-slate-900 h-screen w-screen font-sans fixed">
-      <h1 className="text-4xl text-white">{title}</h1>
+      <h1 className="text-4xl text-white font-bold">{title}</h1>
       <h2 className="text-md text-white">{subtitle}</h2>
       <div className="flex flex-col gap-3">{children}</div>
     </div>
